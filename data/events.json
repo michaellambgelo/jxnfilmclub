@@ -580,5 +580,19 @@
     "ticketUrl": "https://tickets.malco.com/seat-select?showtimeId=01a01556-2c28-727c-a7bb-e0ad21459b7a",
     "ticketed": false,
     "admission": "own"
+  },
+  {
+    "id": "2026-12-18-party-girl",
+    "title": "Lydia Martin's Grit & Gratitude art showcase presents PARTY GIRL (1995) in partnership with JXN Film Club, MS Film Society, and Vibe Studio",
+    "film": "Party Girl",
+    "year": 1995,
+    "date": "2026-12-18",
+    "venue": "Vibe Studio",
+    "poster": "https://image.tmdb.org/t/p/w500/cfGEUftQVjvJHTTc3OKbzfsBamT.jpg",
+    "time": "07:30",
+    "rsvp": true,
+    "ticketUrl": "https://www.vibestudiojxn.com/events",
+    "ticketed": false,
+    "admission": "free"
   }
 ]

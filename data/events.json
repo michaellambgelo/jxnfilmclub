@@ -594,18 +594,5 @@
     "ticketUrl": "https://www.vibestudiojxn.com/event-details/film-screening-party-girl-1996-1",
     "ticketed": false,
     "admission": "free"
-  },
-  {
-    "id": "2026-12-23-it-s-a-wonderful-life",
-    "title": "IT'S A WONDERFUL LIFE (1946) at Fertile Ground Beer Co.",
-    "film": "It's a Wonderful Life",
-    "year": 1946,
-    "date": "2026-12-23",
-    "venue": "Fertile Ground Beer Co.",
-    "poster": "https://image.tmdb.org/t/p/w500/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-    "time": "19:00",
-    "rsvp": true,
-    "ticketed": false,
-    "admission": "free"
   }
 ]
